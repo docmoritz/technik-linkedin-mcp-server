@@ -49,5 +49,8 @@
   "license": "MIT",
   "files": [
     "dist"
-  ]
+  ],
+  "overrides": {
+    "tinypool": "2.1.2"
+  }
 }
