@@ -51,6 +51,7 @@
     "dist"
   ],
   "overrides": {
-    "tinypool": "2.1.2"
+    "tinypool": "2.1.2",
+    "ip-address": "10.3.1"
   }
 }
